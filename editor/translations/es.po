@@ -1241,7 +1241,8 @@ msgstr "Contenido del activo \"%s\" - 1 archivo en conflicto con el proyecto:"
 
 #: editor/editor_asset_installer.cpp
 msgid "Contents of asset \"%s\" - %d files conflict with your project:"
-msgstr "Contenidos de activo \"%s\" - %d archivos en conflicto con su proyecto:"
+msgstr ""
+"Contenidos de activo \"%s\" - %d archivos en conflicto con su proyecto:"
 
 #: editor/editor_asset_installer.cpp
 msgid "Contents of asset \"%s\" - No files conflict with your project:"
@@ -3173,8 +3174,8 @@ msgstr ""
 "Esto configurará tu proyecto para las compilaciones personalizadas de "
 "Android instalando la plantilla base en \"res://android/build\".\n"
 "Luego podrás aplicar las modificaciones y compilar tu propio APK "
-"personalizado al exportarlo (agregando módulos, cambiando el "
-"AndroidManifest.xml, etc.).\n"
+"personalizado al exportarlo (agregando módulos, cambiando el AndroidManifest."
+"xml, etc.).\n"
 "Ten en cuenta que para realizar compilaciones personalizadas en lugar de "
 "usar APKs predefinidos, la opción \"Use Custom Build\" debería estar "
 "habilitada en la configuración de exportación de Android."
@@ -12788,8 +12789,8 @@ msgid ""
 "Unable to overwrite res://android/project/src/main/res/*.xml files with "
 "project name"
 msgstr ""
-"No es posible sobrescribir los archivos res://android/project/src/main/res/"
-"*.xml con el nombre del proyecto"
+"No es posible sobrescribir los archivos res://android/project/src/main/res/*."
+"xml con el nombre del proyecto"
 
 #: platforms/android/export/export_plugin.cpp
 msgid "Could not export project files to gradle project\n"
