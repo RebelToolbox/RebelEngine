@@ -66,7 +66,7 @@ def configure(env):
             env.Prepend(CCFLAGS=["-O3", "-fomit-frame-pointer", "-ftree-vectorize"])
         elif env["optimize"] == "size":  # optimize for size
             env.Prepend(CCFLAGS=["-Os", "-ftree-vectorize"])
-        if env["arch"] != "arm64":
+        if env["arch"] and env["arch"] != "arm64":
             env.Prepend(CCFLAGS=["-msse2"])
 
         if env["debug_symbols"]:
@@ -97,14 +97,14 @@ def configure(env):
     if "OSXCROSS_ROOT" in os.environ:
         env["osxcross"] = True
 
-    if env["arch"] == "arm64":
-        print("Building for macOS 10.15+, platform arm64.")
-        env.Append(CCFLAGS=["-arch", "arm64", "-mmacosx-version-min=10.15"])
-        env.Append(LINKFLAGS=["-arch", "arm64", "-mmacosx-version-min=10.15"])
-    else:
+    if env["arch"] == "x86-64":
         print("Building for macOS 10.12+, platform x86-64.")
         env.Append(CCFLAGS=["-arch", "x86_64", "-mmacosx-version-min=10.12"])
         env.Append(LINKFLAGS=["-arch", "x86_64", "-mmacosx-version-min=10.12"])
+    else:  # env["arch"] == "arm64"
+        print("Building for macOS 10.15+, platform arm64.")
+        env.Append(CCFLAGS=["-arch", "arm64", "-mmacosx-version-min=10.15"])
+        env.Append(LINKFLAGS=["-arch", "arm64", "-mmacosx-version-min=10.15"])
 
     if not "osxcross" in env:  # regular native build
         if env["macports_clang"] != "no":
@@ -130,10 +130,10 @@ def configure(env):
 
     else:  # osxcross build
         root = os.environ.get("OSXCROSS_ROOT", 0)
-        if env["arch"] == "arm64":
-            basecmd = root + "/target/bin/arm64-apple-" + env["osxcross_sdk"] + "-"
-        else:
+        if env["arch"] == "x86-64":
             basecmd = root + "/target/bin/x86_64-apple-" + env["osxcross_sdk"] + "-"
+        else:  # env["arch"] == "arm64"
+            basecmd = root + "/target/bin/arm64-apple-" + env["osxcross_sdk"] + "-"
 
         ccache_path = os.environ.get("CCACHE")
         if ccache_path is None:
@@ -173,7 +173,7 @@ def configure(env):
     ## Dependencies
 
     if env["builtin_libtheora"]:
-        if env["arch"] != "arm64":
+        if env["arch"] and env["arch"] != "arm64":
             env["x86_libtheora_opt_gcc"] = True
 
     ## Flags

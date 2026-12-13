@@ -128,7 +128,7 @@ opts.Add(
         "target", "Compilation target", "debug", ("debug", "release_debug", "release")
     )
 )
-opts.Add("arch", "Platform-dependent architecture (arm/arm64/x86/x64/mips/...)", "")
+opts.Add("arch", "Platform-dependent architecture (arm/arm64/x86/x86-64/)", "")
 opts.Add(
     EnumVariable("bits", "Target platform bits", "default", ("default", "32", "64"))
 )
