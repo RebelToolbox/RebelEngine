@@ -10,6 +10,7 @@ We aim to recognise all contributors, not just those that write code.
     cyanjiang
     Daniela Ortner (DanielaOrtner)
     Ettore Atalan (Atalanttore)
+    Fco. Javier F. Serrador (fserrador)
     Marcel Admiraal (madmiraal)
     Ricky Tigg (Ricky-Tigg)
     Silvério Santos (SantosSi)
