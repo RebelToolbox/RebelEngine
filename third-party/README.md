@@ -289,7 +289,7 @@ Files created from make and modified for Rebel Engine:
 
 - Project: https://www.zlib.net
 - Source: https://github.com/madler/zlib
-- Version: 1.3.2 (da607da739fa6047df13e66a2af6b8bec7c2a498, February 2026)
+- Version: 1.4 (99623ef7097352da7993ba614161fd6a311e046e, November 2026)
 - License: zlib
 
 Files copied from the library source:
@@ -530,7 +530,7 @@ Patch files for the changes are included in the patches/ folder.
 ## zlib
 
 - Source: https://www.zlib.net
-- Version: 1.3.2 (da607da739fa6047df13e66a2af6b8bec7c2a498, February 2026)
+- Version: 1.4 (99623ef7097352da7993ba614161fd6a311e046e, November 2026)
 - License: zlib
 
 Files copied from the library source:
