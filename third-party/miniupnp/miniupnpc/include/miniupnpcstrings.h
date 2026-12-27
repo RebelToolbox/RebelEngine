@@ -1,10 +1,8 @@
 #ifndef MINIUPNPCSTRINGS_H_INCLUDED
 #define MINIUPNPCSTRINGS_H_INCLUDED
 
-#include "core/version.h"
-
-#define OS_STRING VERSION_NAME
-#define MINIUPNPC_VERSION_STRING "2.3.3"
+#define OS_STRING "Rebel Engine"
+#define MINIUPNPC_VERSION_STRING "2.3.5"
 
 #if 0
 /* according to "UPnP Device Architecture 1.0" */

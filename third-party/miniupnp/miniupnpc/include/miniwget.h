@@ -1,4 +1,4 @@
-/* $Id: miniwget.h,v 1.15 2025/03/02 01:14:38 nanard Exp $ */
+/* $Id: miniwget.h,v 1.14 2025/02/08 23:15:17 nanard Exp $ */
 /* Project : miniupnp
  * Author : Thomas Bernard
  * http://miniupnp.free.fr/ or https://miniupnp.tuxfamily.org/

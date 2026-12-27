@@ -273,16 +273,23 @@ Files copied from the library source:
 
 - Project: http://miniupnp.free.fr/
 - Source: https://github.com/miniupnp/miniupnp
-- Version: 2.3.3 (bf4215a7574f88aa55859db9db00e3ae58cf42d6, May 2025)
+- Version: 2.3.5 (e1db7c47295d38b2b416c892779dae9afa434016, November 2026)
 - License: BSD-3-Clause
 
 Files copied from the library source:
 - All files from miniupnpc/include/ directory
-- All files from miniupnpc/src/ directory except listdevices.c, minihttptestserver.c, miniupnpcmodule.c, minixmlvalid.c, upnpc.c, upnperrors.c, and all test* files.
+- All files from miniupnpc/src/ directory except
+  - listdevices.c,
+  - minihttptestserver.c,
+  - miniupnpcmodule.c,
+  - minixmlvalid.c,
+  - upnpc.c,
+  - upnperrors.c,
+  - all test* files.
 - LICENSE
 
-Files created from make and modified for Rebel Engine:
-- miniupnpc/include/miniupnpcstrings.h
+Note: Includes a patch file for creating miniupnpc/include/miniupnpcstrings.h
+      that is based on the upstream CMake files and modified for Rebel Engine.
 
 
 ## minizip
