@@ -120,7 +120,7 @@ env_third_party.add_source_files(third_party_obj, third_party_minizip_sources)
 # though we currently use some private symbols
 # https://github.com/godotengine/godot/issues/17374
 if env["builtin_zstd"]:
-    third_party_zstd_dir = "#third-party/zstd/"
+    third_party_zstd_dir = "#third-party/zstd/lib/"
     third_party_zstd_sources = [
         "common/debug.c",
         "common/entropy_common.c",
@@ -141,6 +141,7 @@ if env["builtin_zstd"]:
         "compress/zstd_opt.c",
         "compress/zstdmt_compress.c",
         "compress/zstd_compress_literals.c",
+        "compress/zstd_preSplit.c",
         "compress/zstd_compress_sequences.c",
         "compress/zstd_compress_superblock.c",
         "decompress/huf_decompress.c",
@@ -155,7 +156,7 @@ if env["builtin_zstd"]:
     env_third_party.Prepend(
         CPPPATH=[third_party_zstd_dir, third_party_zstd_dir + "common"]
     )
-    env_third_party.Append(CPPDEFINES=["ZSTD_STATIC_LINKING_ONLY"])
+    env_third_party.Append(CPPDEFINES=["ZSTD_STATIC_LINKING_ONLY", "ZSTD_DISABLE_ASM"])
     env.Prepend(CPPPATH=third_party_zstd_dir)
     # Also needed in main env includes will trigger warnings
     env.Append(CPPDEFINES=["ZSTD_STATIC_LINKING_ONLY"])
