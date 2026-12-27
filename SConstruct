@@ -479,18 +479,15 @@ if selected_platform in platform_list:
     detect.configure(env)
 
     # Set our C and C++ standard requirements.
-    # Prepending to make it possible to override
-    # This needs to come after `configure`, otherwise we don't have env.msvc.
+    # It's prepended to make it possible to override.
+    # Needs to come after `configure`, which defines env.msvc.
     if not env.msvc:
-        # Specifying GNU extensions support explicitly, which are supported by
-        # both GCC and Clang. This mirrors GCC and Clang's current default
-        # compile flags if no -std is specified.
-        env.Prepend(CFLAGS=["-std=gnu11"])
-        env.Prepend(CXXFLAGS=["-std=gnu++14"])
+        # The C GNU extensions are used, because some third-party libraries depend on them.
+        env.Prepend(CFLAGS=["-std=gnu17"])
+        env.Prepend(CXXFLAGS=["-std=c++17"])
     else:
-        # MSVC doesn't have clear C standard support, /std only covers C++.
-        # We apply it to CCFLAGS (both C and C++ code) in case it impacts C features.
-        env.Prepend(CCFLAGS=["/std:c++14"])
+        env.Prepend(CFLAGS=["/std:c17"])
+        env.Prepend(CXXFLAGS=["/std:c++17"])
 
     # Configure compiler warnings
     if env.msvc:  # MSVC
