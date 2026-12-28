@@ -1,4 +1,4 @@
-/* $Id: miniupnpctypes.h,v 1.5 2025/03/02 01:15:44 nanard Exp $ */
+/* $Id: miniupnpctypes.h,v 1.4 2025/02/08 23:15:16 nanard Exp $ */
 /* Project: miniupnp
  * http://miniupnp.free.fr/ or https://miniupnp.tuxfamily.org
  * Author: Thomas Bernard

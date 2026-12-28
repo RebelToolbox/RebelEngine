@@ -1,4 +1,4 @@
-/* $Id: minisoap.c,v 1.36 2025/05/25 21:56:48 nanard Exp $ */
+/* $Id: minisoap.c,v 1.35 2025/04/27 21:13:45 nanard Exp $ */
 /* vim: tabstop=4 shiftwidth=4 noexpandtab
  * Project : miniupnp
  * Author : Thomas Bernard
