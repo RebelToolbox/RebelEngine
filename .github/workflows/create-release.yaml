@@ -25,15 +25,15 @@ jobs:
             artifact: windows-editor
             build-options: production=yes target=release_debug
 
-          - name: macOS Editor x86 64 bit
-            os: macos-15
-            artifact: macos-editor-x86-64
-            build-options: production=yes target=release_debug
-
-          - name: macOS Editor armv8 64 bit
+          - name: macOS Editor ARM64
             os: macos-15
             artifact: macos-editor-arm64
-            build-options: production=yes target=release_debug arch=arm64
+            build-options: production=yes target=release_debug
+
+          - name: macOS Editor x86-64
+            os: macos-15
+            artifact: macos-editor-x86-64
+            build-options: production=yes target=release_debug arch="x86-64"
 
           # Rebel Engine Linux builds
           - name: Linux Engine 64 bit
@@ -68,33 +68,33 @@ jobs:
             build-options: production=yes tools=no target=release_debug bits=32
 
           # Rebel Engine macOS builds
-          - name: macOS Engine x86 64 bit
-            os: macos-15
-            artifact: macos-engine-x86-64
-            build-options: production=yes tools=no target=release
-
-          - name: macOS Engine x86 64 bit Debug
-            os: macos-15
-            artifact: macos-engine-x86-64-debug
-            build-options: production=yes tools=no target=release_debug
-
-          - name: macOS Engine armv8 64 bit
+          - name: macOS Engine ARM64
             os: macos-15
             artifact: macos-engine-arm64
-            build-options: production=yes tools=no target=release arch=arm64
+            build-options: production=yes tools=no target=release
 
-          - name: macOS Engine armv8 64 bit Debug
+          - name: macOS Engine ARM64 Debug
             os: macos-15
             artifact: macos-engine-arm64-debug
-            build-options: production=yes tools=no target=release_debug arch=arm64
+            build-options: production=yes tools=no target=release_debug
+
+          - name: macOS Engine x86-64
+            os: macos-15
+            artifact: macos-engine-x86-64
+            build-options: production=yes tools=no target=release arch=x86-64
+
+          - name: macOS Engine x86-64 Debug
+            os: macos-15
+            artifact: macos-engine-x86-64-debug
+            build-options: production=yes tools=no target=release_debug arch=x86-64
 
           # Rebel Engine Android Library builds
-          - name: Android Engine Library armv8 64 bit
+          - name: Android Engine Library arm64
             os: ubuntu-24.04
             artifact: android-engine-library-arm64
             build-options: platform=android production=yes tools=no target=release
 
-          - name: Android Engine Library armv8 64 bit Debug
+          - name: Android Engine Library arm64 Debug
             os: ubuntu-24.04
             artifact: android-engine-library-arm64-debug
             build-options: platform=android production=yes tools=no target=release_debug
@@ -109,12 +109,12 @@ jobs:
             artifact: android-engine-library-arm-neon-debug
             build-options: platform=android production=yes tools=no target=release_debug android_arch=armv7
 
-          - name: Android Engine Library x86 64 bit
+          - name: Android Engine Library x86-64
             os: ubuntu-24.04
             artifact: android-engine-library-x86-64
             build-options: platform=android production=yes tools=no target=release android_arch=x86_64
 
-          - name: Android Engine Library x86 64 bit Debug
+          - name: Android Engine Library x86-64 Debug
             os: ubuntu-24.04
             artifact: android-engine-library-x86-64-debug
             build-options: platform=android production=yes tools=no target=release_debug android_arch=x86_64
@@ -140,15 +140,15 @@ jobs:
             artifact: ios-engine-library-arm64-debug
             build-options: platform=ios production=yes tools=no target=release_debug
 
-          - name: iOS Engine Library x86 64 bit Simulator
+          - name: iOS Engine Library x86-64 Simulator
             os: macos-latest
             artifact: ios-engine-library-x86-64
-            build-options: platform=ios production=yes tools=no ios_simulator=yes target=release arch=x86_64
+            build-options: platform=ios production=yes tools=no ios_simulator=yes target=release arch=x86-64
 
-          - name: iOS Engine Library x86 64 bit Simulator Debug
+          - name: iOS Engine Library x86-64 Simulator Debug
             os: macos-latest
             artifact: ios-engine-library-x86-64-debug
-            build-options: platform=ios production=yes tools=no ios_simulator=yes target=release_debug arch=x86_64
+            build-options: platform=ios production=yes tools=no ios_simulator=yes target=release_debug arch=x86-64
 
           # Rebel Engine Web builds
           - name: Web Engine
@@ -234,7 +234,7 @@ jobs:
           # Copy Android libraries to project's jniLibs folders
           # For each library identify the correct build and architecture folder.
           project_src_dir=platforms/android/project/engine/src
-          stl_lib_src_dir=$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/
+          stl_lib_src_dir=$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib
           rebel_lib_file=librebel_android.so
           for library in `ls -1 bin/librebel.android.*`; do
             case $library in
@@ -250,11 +250,11 @@ jobs:
                 ;;
             esac
             case $arch_id in
-              armv7 )
+              arm )
                 arch="armeabi-v7a"
                 triple="arm-linux-androideabi"
                 ;;
-              armv8 )
+              arm64 )
                 arch="arm64-v8a"
                 triple="aarch64-linux-android"
                 ;;
@@ -262,7 +262,7 @@ jobs:
                 arch="x86"
                 triple="i686-linux-android"
                 ;;
-              x86_64 )
+              x86-64 )
                 arch="x86_64"
                 triple="x86_64-linux-android"
                 ;;
@@ -334,7 +334,7 @@ jobs:
           do
             lipo -create         \
             bin/$build.64        \
-            bin/$build.arm64     \
+            bin/$build.x86-64    \
             -output              \
             bin/$build.universal
           done
@@ -399,9 +399,9 @@ jobs:
           ios_xcode/librebel.ios.release.xcframework/ios-arm64/librebel.a
           cp bin/librebel.ios.opt.debug.arm64.a                                            \
           ios_xcode/librebel.ios.debug.xcframework/ios-arm64/librebel.a
-          cp bin/librebel.ios.opt.x86_64.simulator.a                                       \
+          cp bin/librebel.ios.opt.x86-64.simulator.a                                       \
           ios_xcode/librebel.ios.release.xcframework/ios-arm64_x86_64-simulator/librebel.a
-          cp bin/librebel.ios.opt.debug.x86_64.simulator.a                                 \
+          cp bin/librebel.ios.opt.debug.x86-64.simulator.a                                 \
           ios_xcode/librebel.ios.debug.xcframework/ios-arm64_x86_64-simulator/librebel.a
           cd ios_xcode/
           echo "::group::Zip iOS Template."

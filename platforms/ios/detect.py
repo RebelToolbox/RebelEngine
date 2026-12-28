@@ -52,7 +52,7 @@ def configure(env):
         sys.exit()
     if not env["arch"]:
         env["arch"] = "arm64"
-    supported_archs = ["x86_64", "arm64"]
+    supported_archs = ["x86-64", "arm64"]
     if env["arch"] not in supported_archs:
         print("iOS does not support arch=%s.", env["arch"])
         sys.exit()
