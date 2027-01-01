@@ -5,23 +5,6 @@
 // SPDX-License-Identifier: MIT
 
 /*
- * Based on Rebel's patched VHACD-version of Bullet's btConvexHullComputer.
- * See /third-party/vhacd/btConvexHullComputer.cpp at
- * 64403ddcab9f1dca2408f0a412a22d899708bbb1 In turn, based on
- * /src/LinearMath/btConvexHullComputer.cpp in
- * <https://github.com/bulletphysics/bullet3> at
- * 73b217fb07e7e3ce126caeb28ab3c9ddd0718467
- *
- * Changes:
- * - int32_t is consistently used instead of int in some cases
- * - integrated patch db0d6c92927f5a1358b887f2645c11f3014f0e8a from Bullet
- * (CWE-190 integer overflow in btConvexHullComputer)
- * - adapted to Rebel's code style
- * - replaced Bullet's types (e.g. vectors) with Rebel's
- * - replaced custom Pool implementation with PagedAllocator
- */
-
-/*
 Copyright (c) 2011 Ole Kniemeyer, MAXON, www.maxon.net
 
 This software is provided 'as-is', without any express or implied warranty.

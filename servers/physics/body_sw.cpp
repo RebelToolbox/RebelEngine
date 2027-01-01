@@ -33,8 +33,7 @@ void BodySW::update_inertias() {
 
     switch (mode) {
         case PhysicsServer::BODY_MODE_RIGID: {
-            // Update tensor for all shapes, not the best way but should be
-            // somehow OK. (inspired from bullet)
+            // Update tensor for all shapes.
             real_t total_area = 0;
 
             for (int i = 0; i < get_shape_count(); i++) {

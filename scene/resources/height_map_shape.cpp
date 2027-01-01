@@ -12,9 +12,7 @@ Vector<Vector3> HeightMapShape::get_debug_mesh_lines() {
     Vector<Vector3> points;
 
     if ((map_width != 0) && (map_depth != 0)) {
-        // This will be slow for large maps...
-        // also we'll have to figure out how well bullet centers this shape...
-
+        // This will be slow for large maps.
         Vector2 size(map_width - 1, map_depth - 1);
         Vector2 start = size * -0.5;
 

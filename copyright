@@ -130,11 +130,6 @@ Copyright: 2022-Present, Rebel Engine contributors
  2007, Starbreeze Studios
 License: Expat and Zlib
 
-Files: ./third-party/bullet/
-Comment: Bullet Continuous Collision Detection and Physics Library
-Copyright: 2003-2013, Erwin Coumans
-License: Zlib
-
 Files: ./third-party/ca-bundle/ca-bundle.crt
 Comment: Mozilla CA certificate bundle
 Copyright: Mozilla Contributors

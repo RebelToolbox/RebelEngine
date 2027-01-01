@@ -641,7 +641,7 @@ public:
     }
 
     float get_contact_impulse(int p_contact_idx) const override {
-        return 0.0f; // Only implemented for bullet
+        return 0.0f;
     }
 
     int get_contact_local_shape(int p_contact_idx) const override {
