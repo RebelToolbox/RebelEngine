@@ -533,9 +533,13 @@ Files copied from the library source:
 
 - Project: https://facebook.github.io/zstd/
 - Source: https://github.com/facebook/zstd
-- Version: 1.4.8 (97a3da1df009d4dc67251de0c4b1c9d7fe286fc1, 2020)
+- Version: 1.6.0 (916e8e70b33317d469a41ee837e47317807815c8, November 2026)
 - License: BSD-3-Clause
 
 Files copied from the library source:
-- lib/{common/,compress/,decompress/,zstd.h}
+- lib/common/
+- lib/compress/
+- lib/decompress/
+- lib/zstd.h
+- lib/zstd_errors.h
 - LICENSE
