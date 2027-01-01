@@ -217,7 +217,6 @@ opts.Add(
 )
 
 # Third-party libraries
-opts.Add(BoolVariable("builtin_bullet", "Use the built-in Bullet library", True))
 opts.Add(
     BoolVariable("builtin_certs", "Use the built-in SSL certificates bundles", True)
 )

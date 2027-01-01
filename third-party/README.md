@@ -1,21 +1,6 @@
 # Third party libraries
 
 
-## bullet
-
-- Project: https://pybullet.org/wordpress/
-- Source: https://github.com/bulletphysics/bullet3
-- Version: 3.25 (2c204c49e56ed15ec5fcfa71d199ab6d6570b3f5, April 2022)
-- License: zlib
-
-Files copied from the library source:
-- `src/*` apart from CMakeLists.txt and premake4.lua files
-- `LICENSE.txt`, and `VERSION` as `VERSION.txt`
-
-Note: Includes fixes sent upstream.
-Patch files for the changes are included in the patches/ folder.
-
-
 ## certs
 
 - Project: https://curl.se/docs/caextract.html

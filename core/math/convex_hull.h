@@ -30,9 +30,8 @@ misrepresented as being the original software.
 #include "core/math/vector3.h"
 #include "core/vector.h"
 
-/// Convex hull implementation based on Preparata and Hong
-/// See http://code.google.com/p/bullet/issues/detail?id=275
-/// Ole Kniemeyer, MAXON Computer GmbH
+// Convex hull implementation based on Preparata and Hong
+// Ole Kniemeyer, MAXON Computer GmbH
 class ConvexHullComputer {
 public:
     class Edge {

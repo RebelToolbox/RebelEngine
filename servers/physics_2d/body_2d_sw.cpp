@@ -25,8 +25,7 @@ void Body2DSW::update_inertias() {
                 _inv_inertia = inertia > 0 ? (1.0 / inertia) : 0;
                 break;
             }
-            // update tensor for allshapes, not the best way but should be
-            // somehow OK. (inspired from bullet)
+            // Update tensor for all shapes.
             real_t total_area = 0;
 
             for (int i = 0; i < get_shape_count(); i++) {

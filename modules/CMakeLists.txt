@@ -4,7 +4,6 @@
 set(parent_source_files ${project_source_files})
 
 # Add modules that build third-party libraries.
-add_subdirectory(bullet)
 add_subdirectory(cvtt)
 add_subdirectory(enet)
 add_subdirectory(etc)
