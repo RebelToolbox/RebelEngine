@@ -2,6 +2,10 @@
   <img src="rebel-engine.png" alt="Rebel Engine"/>
 </p>
 
+[![🏗️ Build Tests](https://github.com/RebelToolbox/RebelEngine/actions/workflows/build-tests.yaml/badge.svg)](https://github.com/RebelToolbox/RebelEngine/actions/workflows/build-tests.yaml)
+[![🕹️ Run Tests](https://github.com/RebelToolbox/RebelEngine/actions/workflows/run-tests.yaml/badge.svg)](https://github.com/RebelToolbox/RebelEngine/actions/workflows/run-tests.yaml)
+[![📝 Style Tests](https://github.com/RebelToolbox/RebelEngine/actions/workflows/style-tests.yaml/badge.svg)](https://github.com/RebelToolbox/RebelEngine/actions/workflows/style-tests.yaml)
+[![📖 Documentation Tests](https://github.com/RebelToolbox/RebelEngine/actions/workflows/documentation-tests.yaml/badge.svg)](https://github.com/RebelToolbox/RebelEngine/actions/workflows/documentation-tests.yaml)
 [![Translation status](https://hosted.weblate.org/widget/rebel-toolbox/svg-badge.svg)](https://hosted.weblate.org/engage/rebel-toolbox/)
 
 Rebel Engine is a cross-platform game engine and game development tool for creating desktop (Windows, Linux and MacOS), mobile (Android and iPhone) and web games.

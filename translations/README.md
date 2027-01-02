@@ -1,4 +1,5 @@
 # Rebel Engine API Translations
+[![Translation status](https://hosted.weblate.org/widget/rebel-toolbox/rebel-engine-api/svg-badge.svg)](https://hosted.weblate.org/projects/rebel-toolbox/rebel-engine-api/)
 
 This folder contains the Rebel Engine API translation files that are synched with Weblate.
 

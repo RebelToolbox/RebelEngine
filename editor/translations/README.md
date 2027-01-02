@@ -1,4 +1,5 @@
 # Rebel Editor Translations
+[![Translation status](https://hosted.weblate.org/widget/rebel-toolbox/rebel-editor/svg-badge.svg)](https://hosted.weblate.org/projects/rebel-toolbox/rebel-editor/)
 
 This folder contains the Rebel Editor translation files that are synched with Weblate.
 
