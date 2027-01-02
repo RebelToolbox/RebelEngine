@@ -60998,14 +60998,6 @@ msgstr ""
 
 #: docs/ProjectSettings.xml
 msgid ""
-"Sets whether the 3D physics world will be created with support for "
-"[SoftBody] physics. Only applies to the Bullet physics engine."
-msgstr ""
-"[சாஃப்ட் பாடி] இயற்பியலுக்கான ஆதரவுடன் 3D இயற்பியல் உலகம் உருவாக்கப்படுமா என்பதை "
-"அமைக்கிறது. புல்லட் இயற்பியல் இயந்திரத்திற்கு மட்டுமே பொருந்தும்."
-
-#: docs/ProjectSettings.xml
-msgid ""
 "The default angular damp in 3D.\n"
 "[b]Note:[/b] Good values are in the range [code]0[/code] to [code]1[/code]. "
 "At value [code]0[/code] objects will keep moving with the same velocity. "
@@ -61088,15 +61080,15 @@ msgstr ""
 "குறியீடு] இயல்பாகவே) ஒரு மறு செய்கையில் நிறுத்தத்திற்கு பொருளை கொண்டு வரும்."
 
 #: docs/ProjectSettings.xml
+#, fuzzy
 msgid ""
 "Sets which physics engine to use for 3D physics.\n"
-"\"DEFAULT\" is currently the [url=https://pybullet.org/wordpress/]Bullet[/"
-"url] physics engine. The \"Rebel Physics\" engine is still supported as an "
-"alternative."
+"\"DEFAULT\" and \"Rebel Physics\" are the same, as there is currently no "
+"alternative 3D physics server implemented."
 msgstr ""
-"3D இயற்பியலுக்கு எந்த இயற்பியல் இயந்திரத்தைப் பயன்படுத்த வேண்டும் என்பதை அமைக்கிறது.\n"
-" \"இயல்புநிலை\" தற்போது [url = https: //pybullet.org/wordpress/] புல்லட் [/url] "
-"இயற்பியல் இயந்திரம். \"கிளர்ச்சி இயற்பியல்\" இயந்திரம் இன்னும் மாற்றாக ஆதரிக்கப்படுகிறது."
+"2 டி இயற்பியலுக்கு எந்த இயற்பியல் இயந்திரத்தைப் பயன்படுத்த வேண்டும் என்பதை அமைக்கிறது.\n"
+" \"இயல்புநிலை\" மற்றும் \"கிளர்ச்சி இயற்பியல்\" ஆகியவை ஒரே மாதிரியானவை, ஏனெனில் "
+"தற்போது மாற்று 2 டி இயற்பியல் சேவையகம் செயல்படுத்தப்படவில்லை."
 
 #: docs/ProjectSettings.xml
 msgid ""
