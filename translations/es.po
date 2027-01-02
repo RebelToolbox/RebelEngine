@@ -60935,15 +60935,6 @@ msgstr ""
 #: docs/ProjectSettings.xml
 #, fuzzy
 msgid ""
-"Sets whether the 3D physics world will be created with support for "
-"[SoftBody] physics. Only applies to the Bullet physics engine."
-msgstr ""
-"Establece si el mundo de la física 3D se creará con soporte para la física "
-"[SoftBody]. Sólo se aplica al motor de física de Bullet."
-
-#: docs/ProjectSettings.xml
-#, fuzzy
-msgid ""
 "The default angular damp in 3D.\n"
 "[b]Note:[/b] Good values are in the range [code]0[/code] to [code]1[/code]. "
 "At value [code]0[/code] objects will keep moving with the same velocity. "
@@ -61037,14 +61028,12 @@ msgstr ""
 #, fuzzy
 msgid ""
 "Sets which physics engine to use for 3D physics.\n"
-"\"DEFAULT\" is currently the [url=https://pybullet.org/wordpress/]Bullet[/"
-"url] physics engine. The \"Rebel Physics\" engine is still supported as an "
-"alternative."
+"\"DEFAULT\" and \"Rebel Physics\" are the same, as there is currently no "
+"alternative 3D physics server implemented."
 msgstr ""
-"Establece qué motor de física usar para la física 3D.\n"
-"\"DEFAULT\" es actualmente el motor de física [url=https://bulletphysics."
-"org]Bullet[/url]. El motor de \"Rebel Physics\" sigue siendo soportado como "
-"una alternativa."
+"Establece qué motor de física usar para la física 2D.\n"
+"\"DEFAULT\" y \"Rebel Physics\" son lo mismo, ya que actualmente no hay "
+"ningún servidor de física 2D alternativo implementado."
 
 #: docs/ProjectSettings.xml
 msgid ""
