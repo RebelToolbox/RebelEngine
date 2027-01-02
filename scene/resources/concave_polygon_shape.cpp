@@ -78,5 +78,5 @@ ConcavePolygonShape::ConcavePolygonShape() :
             PhysicsServer::SHAPE_CONCAVE_POLYGON
         )
     ) {
-    // set_planes(Vector3(1,1,1));
+    set_faces(PoolVector<Vector3>());
 }
