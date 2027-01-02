@@ -1133,14 +1133,18 @@ SoftBody::SoftBody() :
     simulation_started(false),
     pinned_points_cache_dirty(true),
     ray_pickable(true) {
-    PhysicsServer::get_singleton()->body_attach_object_instance_id(
-        physics_rid,
-        get_instance_id()
-    );
+    if (physics_rid.is_valid()) {
+        PhysicsServer::get_singleton()->body_attach_object_instance_id(
+            physics_rid,
+            get_instance_id()
+        );
+    }
 }
 
 SoftBody::~SoftBody() {
-    PhysicsServer::get_singleton()->free(physics_rid);
+    if (physics_rid.is_valid()) {
+        PhysicsServer::get_singleton()->free(physics_rid);
+    }
 }
 
 void SoftBody::reset_softbody_pin() {
